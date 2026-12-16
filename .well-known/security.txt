@@ -1,0 +1,6 @@
+Contact: https://hackerone.com/bro108
+Expires: 2027-12-16T00:00:00.000Z
+Preferred-Languages: ar, en
+# Nothing on this site stores or collects data — it is fully static.
+# If you are here for the CTF: welcome, operator.
+# X-Debug: MUcPrJWGZKOvnGRjLHqIqTDloUynHG09

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#03070a">
+<title>Kali Root (@badro108) — Offensive Security Researcher</title>
+<meta name="description" content="Kali Root (@badro108): pentester and cybersecurity researcher from Algeria. Interactive 3D portfolio with a hidden CTF. باحث أمن سيبراني ومختبر اختراق.">
+<meta name="author" content="Kali Root">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kali Root (@badro108) — Offensive Security Researcher">
+<meta property="og:description" content="Pentester & cybersecurity researcher. Interactive 3D portfolio with a hidden CTF.">
+<meta property="og:image" content="https://kaliroot112.github.io/bro108/og.jpg">
+<meta property="og:url" content="https://kaliroot112.github.io/bro108/">
+<link rel="canonical" href="https://kaliroot112.github.io/bro108/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<noscript><link rel="stylesheet" href="noscript.css"></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kali Root","alternateName":"badro108","jobTitle":"Penetration tester & cybersecurity researcher","nationality":"Algerian","sameAs":["https://profile.hackthebox.com/profile/019f42d6-8422-70ad-906f-56c1c4319525","https://hackerone.com/bro108"]}</script>
+</head>
+<body>
+
+<div id="boot" aria-hidden="true">
+  <pre id="boot-log"></pre>
+  <div class="boot-bar"><i id="boot-fill"></i></div>
+  <div class="boot-pct" id="boot-pct">0%</div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="rain" aria-hidden="true"></canvas>
+<div class="strip l" aria-hidden="true"><div id="stripL"></div></div>
+<div class="strip r" aria-hidden="true"><div id="stripR"></div></div>
+<div id="cipher" aria-hidden="true"></div>
+<div class="scan" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="logo" href="#hero">0x<b>BADRO</b></a>
+  <nav id="nav" aria-label="Sections">
+    <a href="#hero" data-i="0">/root</a>
+    <a href="#about" data-i="1">/whoami</a>
+    <a href="#skills" data-i="2">/arsenal</a>
+    <a href="#method" data-i="3">/method</a>
+    <a href="#contact" data-i="4">/contact</a>
+  </nav>
+  <div class="status">
+    <button id="open-term" type="button" data-i18n-title="term.open" title="Open terminal">&gt;_</button>
+    <button id="lang" type="button" data-i18n="lang.btn">عربي</button>
+    <span class="dot"></span><span id="clock">00:00:00</span>
+  </div>
+</header>
+
+<aside class="hud" aria-hidden="true">
+  <div><span data-i18n="hud.total">ATTACK SURFACE</span> <b id="hud-total">0</b></div>
+  <div><span data-i18n="hud.patched">PATCHED</span> <b id="hud-patched" class="ok">0</b></div>
+  <div><span data-i18n="hud.vuln">EXPLOITABLE</span> <b id="hud-vuln" class="bad">0</b></div>
+  <p data-i18n="hud.tip">Click the red nodes to validate &amp; patch.</p>
+</aside>
+
+<div class="terminal" id="term" aria-hidden="true"><div id="term-out"></div></div>
+
+<div id="term-panel" hidden role="dialog" aria-label="Terminal" dir="ltr">
+  <div class="tp-head"><span>kali@badro108:~$</span><button id="tp-close" type="button" aria-label="Close">×</button></div>
+  <div id="tp-out" aria-live="polite"></div>
+  <label class="tp-line"><span>$</span><input id="tp-in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="200" aria-label="Command"></label>
+</div>
+
+<main>
+  <section id="hero" data-i="0">
+    <p class="kicker" data-i18n="hero.kicker">// offensive security · red team · research</p>
+    <h1 class="glitch" data-text="BREAK IT.&#10;PROVE IT.&#10;FIX IT." data-i18n="hero.h1">BREAK IT.
+PROVE IT.
+FIX IT.</h1>
+    <p class="lead" data-i18n="hero.lead">I find what attackers can actually exploit — then show exactly how to close it.</p>
+    <div class="cta"><a href="#method" class="btn" data-i18n="hero.cta1">Methodology</a><a href="#contact" class="btn ghost" data-i18n="hero.cta2">Get in touch</a></div>
+    <div class="scroll" data-i18n="hero.scroll">SCROLL ↓</div>
+    <p class="termhint" data-i18n="hero.term">press ` to open the terminal · it hides a CTF</p>
+  </section>
+
+  <section id="about" data-i="1">
+    <p class="kicker" data-i18n="about.kicker">01 / whoami</p>
+    <h2 data-i18n="about.h2">Pentester &amp; cybersecurity researcher.</h2>
+    <p data-i18n="about.p">I test web apps, APIs, networks and infrastructure the way real adversaries do — chaining small weaknesses into real impact.</p>
+    <div class="stats">
+      <div><b data-count="35">0</b><span data-i18n="stat.level">HTB level</span></div>
+      <div><b data-count="16046">0</b><span data-i18n="stat.xp">XP on Hack The Box</span></div>
+      <div><b>Skilled</b><span data-i18n="stat.rank">HTB rank</span></div>
+    </div>
+    <p class="note"><span data-i18n="about.loc">Based in Algeria</span> · <a href="https://profile.hackthebox.com/profile/019f42d6-8422-70ad-906f-56c1c4319525" target="_blank" rel="noopener noreferrer nofollow">HTB</a> · <a href="https://hackerone.com/bro108?type=user" target="_blank" rel="noopener noreferrer nofollow">HackerOne</a></p>
+  </section>
+
+  <section id="skills" data-i="2">
+    <p class="kicker" data-i18n="skills.kicker">02 / arsenal</p>
+    <h2 data-i18n="skills.h2">The toolkit.</h2>
+    <div class="chips">
+      <span>Web App Pentest</span><span>API Security</span><span>Active Directory</span>
+      <span>Network Pentest</span><span>Red Teaming</span><span>Reverse Engineering</span>
+      <span>OSINT</span><span>Bug Bounty</span><span>Cloud Security</span>
+      <span>Burp Suite</span><span>Nmap</span><span>Metasploit</span><span>Python</span><span>Bash</span>
+    </div>
+  </section>
+
+  <section id="method" data-i="3">
+    <p class="kicker" data-i18n="method.kicker">03 / methodology</p>
+    <h2 data-i18n="method.h2">How I work.</h2>
+    <div class="cards">
+      <article class="card"><em>01</em><h3 data-i18n="m1.t">Recon</h3><p data-i18n="m1.p">Map the whole attack surface: assets, services, paths.</p></article>
+      <article class="card"><em>02</em><h3 data-i18n="m2.t">Exploit</h3><p data-i18n="m2.p">Validate what is truly exploitable instead of trusting a scanner checklist.</p></article>
+      <article class="card"><em>03</em><h3 data-i18n="m3.t">Prove</h3><p data-i18n="m3.p">Demonstrate impact with clear, reproducible evidence.</p></article>
+      <article class="card"><em>04</em><h3 data-i18n="m4.t">Remediate</h3><p data-i18n="m4.p">Explain what to fix first, and how.</p></article>
+    </div>
+  </section>
+
+  <section id="contact" data-i="4">
+    <p class="kicker" data-i18n="contact.kicker">04 / contact</p>
+    <h2 data-i18n="contact.h2">Need something tested?</h2>
+    <p data-i18n="contact.p">Scoped, authorised engagements only. Reach me through the links below.</p>
+    <div class="cta">
+      <a class="btn" href="https://hackerone.com/bro108?type=user" target="_blank" rel="noopener noreferrer nofollow">HackerOne</a>
+      <a class="btn ghost" href="https://profile.hackthebox.com/profile/019f42d6-8422-70ad-906f-56c1c4319525" target="_blank" rel="noopener noreferrer nofollow">Hack The Box</a>
+    </div>
+    <footer data-i18n="footer">© 2026 Kali Root (@badro108) — all systems tested with permission.</footer>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
